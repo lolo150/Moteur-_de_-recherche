@@ -1,0 +1,1 @@
+"""Refactored search application package."""

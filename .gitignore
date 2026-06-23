@@ -1,0 +1,19 @@
+Environnements virtuels
+.venv/
+venv/
+
+Cache Python
+pycache/
+*.py[cod]
+*$py.class
+
+Fichiers build Python
+build/
+dist/
+*.egg-info/
+
+VS Code
+.vscode/
+
+macOS
+.DS_Store
